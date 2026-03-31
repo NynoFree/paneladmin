@@ -5,7 +5,7 @@ import DashboardPage from './pages/DashboardPage';
 import UsersPage from './pages/UsersPage';
 import SettingsPage from './pages/SettingsPage';
 import ProfilePage from './pages/ProfilePage';
-import PaymentsPage from './pages/PaymentsPage'; // <-- добавьте
+import PaymentsPage from './pages/PaymentsPage';
 
 const PrivateRoute = ({ children }: { children: JSX.Element }) => {
     const token = localStorage.getItem('token');
